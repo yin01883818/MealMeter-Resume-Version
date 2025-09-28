@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="cornflower">#8ecfeb</color>
+    <color name="pictonBlue">#38b3df</color>
+    <color name="feijoa">#9ad47a</color>
+    <color name="apricot">#f0976c</color>
+    <color name="goldenSand">#f0da6c</color>
+    <color name="lavender">#c389dd</color>
+</resources>

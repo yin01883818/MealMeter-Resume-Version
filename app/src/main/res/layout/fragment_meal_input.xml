@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+     >
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        tools:context=".MealInputFragment">
+
+
+        <TextView
+            android:id="@+id/mealSearchLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/searchFood"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/mealInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:ems="10"
+            android:hint="@string/enterMealLabel"
+            android:inputType="text"
+            app:layout_constraintStart_toEndOf="@+id/mealSearchLabel"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/foodSearchResultText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text=""
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/mealInput" />
+
+        <Button
+            android:id="@+id/searchButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="@color/cornflower"
+            android:text="@string/searchLabel"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toStartOf="@+id/resetButton"
+            app:layout_constraintHorizontal_bias="0.715"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/mealInput" />
+
+        <TextView
+            android:id="@+id/manualFoodInputLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/manualInputFoodLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/searchButton" />
+
+        <TextView
+            android:id="@+id/foodNameLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/foodNameLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/manualFoodInputLabel" />
+
+        <EditText
+            android:id="@+id/foodNameInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:ems="10"
+            android:hint="@string/foodNameHint"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintStart_toEndOf="@+id/foodNameLabel"
+            app:layout_constraintTop_toBottomOf="@+id/manualFoodInputLabel" />
+
+        <EditText
+            android:id="@+id/calorieInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="124dp"
+            android:layout_marginTop="24dp"
+            android:ems="4"
+            android:hint="@string/calorieHint"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintStart_toEndOf="@+id/caloriesLabel"
+            app:layout_constraintTop_toBottomOf="@+id/foodNameInput" />
+
+        <TextView
+            android:id="@+id/caloriesUnitType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="@string/caloriesUnitType"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.312"
+            app:layout_constraintStart_toEndOf="@+id/calorieInput"
+            app:layout_constraintTop_toBottomOf="@+id/foodNameInput" />
+
+        <TextView
+            android:id="@+id/caloriesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="52dp"
+            android:text="@string/calorieLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/foodNameLabel" />
+
+        <EditText
+            android:id="@+id/totalFatInputArea"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="124dp"
+            android:layout_marginTop="30dp"
+            android:ems="4"
+            android:hint="@string/gramUnit"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintStart_toEndOf="@+id/totalFatLabel"
+            app:layout_constraintTop_toBottomOf="@+id/calorieInput" />
+
+        <TextView
+            android:id="@+id/totalFatLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/totalFatLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/caloriesLabel" />
+
+        <TextView
+            android:id="@+id/totalFatUnitType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/gramsLabel"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.156"
+            app:layout_constraintStart_toEndOf="@+id/totalFatInputArea"
+            app:layout_constraintTop_toBottomOf="@+id/caloriesUnitType" />
+
+        <EditText
+            android:id="@+id/saturatedFatInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="20dp"
+            android:ems="4"
+            android:hint="@string/gramUnit"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintStart_toEndOf="@+id/saturatedFatLabel"
+            app:layout_constraintTop_toBottomOf="@+id/totalFatInputArea" />
+
+        <TextView
+            android:id="@+id/saturatedFatLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/saturatedFatLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/totalFatLabel" />
+
+        <TextView
+            android:id="@+id/saturatedFatUnitType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="36dp"
+            android:text="@string/gramsLabel"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.172"
+            app:layout_constraintStart_toEndOf="@+id/saturatedFatInput"
+            app:layout_constraintTop_toBottomOf="@+id/totalFatUnitType" />
+
+        <EditText
+            android:id="@+id/carbohydratesInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="92dp"
+            android:layout_marginTop="28dp"
+            android:ems="4"
+            android:hint="@string/gramUnit"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintStart_toEndOf="@+id/carbohydratesLabel"
+            app:layout_constraintTop_toBottomOf="@+id/saturatedFatInput" />
+
+        <TextView
+            android:id="@+id/carbohydratesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/carbohydratesLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/saturatedFatLabel" />
+
+        <TextView
+            android:id="@+id/carbohydratesUnitType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="44dp"
+            android:text="@string/gramsLabel"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.2"
+            app:layout_constraintStart_toEndOf="@+id/carbohydratesInput"
+            app:layout_constraintTop_toBottomOf="@+id/saturatedFatUnitType" />
+
+        <EditText
+            android:id="@+id/sugarsInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="140dp"
+            android:layout_marginTop="28dp"
+            android:ems="4"
+            android:hint="@string/gramUnit"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintStart_toEndOf="@+id/sugarsLabel"
+            app:layout_constraintTop_toBottomOf="@+id/carbohydratesInput" />
+
+        <TextView
+            android:id="@+id/sugarsLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/sugarsLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/carbohydratesLabel" />
+
+        <TextView
+            android:id="@+id/sugarsUnitType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:text="@string/gramsLabel"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.294"
+            app:layout_constraintStart_toEndOf="@+id/sugarsInput"
+            app:layout_constraintTop_toBottomOf="@+id/carbohydratesUnitType" />
+
+        <EditText
+            android:id="@+id/fiberInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:ems="4"
+            android:hint="@string/gramUnit"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintEnd_toStartOf="@+id/fiberUnitType"
+            app:layout_constraintTop_toBottomOf="@+id/sugarsInput" />
+
+        <TextView
+            android:id="@+id/fiberLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginEnd="100dp"
+            android:text="@string/fiberLabel"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toStartOf="@+id/fiberInput"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/sugarsLabel" />
+
+        <TextView
+            android:id="@+id/fiberUnitType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_marginEnd="48dp"
+            android:text="@string/gramsLabel"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/sugarsUnitType" />
+
+        <EditText
+            android:id="@+id/proteinInput"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="136dp"
+            android:layout_marginTop="20dp"
+            android:ems="4"
+            android:hint="@string/gramUnit"
+            android:inputType="text"
+            android:text=""
+            app:layout_constraintStart_toEndOf="@+id/proteinLabel"
+            app:layout_constraintTop_toBottomOf="@+id/fiberInput" />
+
+        <TextView
+            android:id="@+id/proteinLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/proteinLabel"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/fiberLabel" />
+
+        <TextView
+            android:id="@+id/proteinUnitType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="32dp"
+            android:text="@string/gramsLabel"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.213"
+            app:layout_constraintStart_toEndOf="@+id/proteinInput"
+            app:layout_constraintTop_toBottomOf="@+id/fiberUnitType" />
+
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_marginEnd="96dp"
+            android:backgroundTint="@color/cornflower"
+            android:text="@string/resetLabel"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/mealInput" />
+
+        <Button
+            android:id="@+id/continueButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/cornflower"
+            android:text="@string/continueLabel"
+            android:textColor="@color/black"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/proteinInput"
+            app:layout_constraintVertical_bias="0.0" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

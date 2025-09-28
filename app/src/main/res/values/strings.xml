@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Meal Meter</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="menu_display_title">View Meals</string>
+    <string name="menu_meal_input_title">Log Meal</string>
+    <string name="menu_user_info_title">Edit Info</string>
+    <string name="blank"> </string>
+
+    //Start Fragment
+    <string name="welcome">Welcome to
+                            \n
+                            Meal Meter!</string>
+    <string name="skipToMealInputButton">Skip to Meal Input</string>
+    <string name="continueToUserDataButton">Continue</string>
+
+    //User Info Fragment
+    <string name="UserInfoTitle">User Information</string>
+    <string name="heightTag">Height: </string>
+    <string name="feet">Feet</string>
+    <string name="inches">Inches</string>
+    <string name="weightTag">Weight: </string>
+    <string name="pounds">Pounds</string>
+    <string name="ageTag">Age: </string>
+    <string name="years">Years</string>
+    <string name="genderTag">Gender: </string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="undisclosedGender">Prefer not to say</string>
+    <string name="calculate">Calculate</string>
+    <string name="continueToMealInputButton">Continue</string>
+    <string name="goalTitle">Goal?:</string>
+    <string name="gainOption">Gain Weight</string>
+    <string name="loseOption">Lose Weight</string>
+    <string name="trackOption">Maintain</string>
+    <string-array name="activityOptions">
+        <item>No Exercise</item>
+        <item>Light Exercise</item>
+        <item>Moderate Exercise</item>
+        <item>Heavy Exercise</item>
+    </string-array>
+    <string name="activityLabel">How Active?:</string>
+
+    //Meal Input Fragment
+    <string name="MealInput">Meal Input Fragment</string>
+    <string name="searchFood">Search Meal?</string>
+    <string name="resetLabel">Reset</string>
+    <string name="manualInputFoodLabel">Enter food manually?:</string>
+    <string name="foodNameLabel">Food Name:</string>
+    <string name="calorieLabel">Calories:</string>
+    <string name="caloriesUnitType">Cal.</string>
+    <string name="totalFatLabel">Total Fat</string>
+    <string name="saturatedFatLabel">Saturated Fats</string>
+    <string name="gramsLabel">g</string>
+    <string name="carbohydratesLabel">Total Carbs</string>
+    <string name="sugarsLabel">Sugars</string>
+    <string name="fiberLabel">Fiber</string>
+    <string name="proteinLabel">Protein</string>
+    <string name="searchLabel">Search</string>
+    <string name="continueLabel">Save and Continue</string>
+    <string name="foodFound">Food was found!</string>
+    <string name="foodNotFound">Food not found, please use manual entry.</string>
+    <string name="enterMealLabel">Enter meal</string>
+    <string name="foodNameHint">Food Name</string>
+    <string name="calorieHint">Cal</string>
+    <string name="gramUnit">(g)</string>
+
+    //Display Fragment
+    <string name="Display">Display Fragment</string>
+    <string name="title">Today\'s Nutrition</string>
+    <string name="calories_placeholder">Calories: 0</string>
+    <string name="total_fat_placeholder">Total Fat: 0</string>
+    <string name="sat_fat_placeholder">Saturated Fat: 0</string>
+    <string name="carbs_placeholder">Carbohydrates: 0</string>
+    <string name="sugars_placeholder">Sugars: 0</string>
+    <string name="fiber_placeholder">Fiber: 0</string>
+    <string name="protein_placeholder">Protein: 0</string>
+    <string name="calorie_goal_placeholder">Calorie Goal: 1848</string>
+    <string name="reset_button">Reset</string>
+    <string name="goalMessageNotEnoughCalories">Keep going!</string>
+    <string name="goalMessageTooMuchCalories">Careful! You\'ve exceeded your calorie goal.</string>
+    <string name="goalMessageGoalReached">You\'ve hit your calorie goal! Great work!</string>
+    <string name="navButton">Enter a New Meal</string>
+
+    //Nav Graph Labels
+    <string name="start_label">Start</string>
+    <string name="user_info_label">User Information</string>
+    <string name="display_label">Display Today\'s Nutrition</string>
+    <string name="meal_input_label">Log Meal</string>
+
+</resources>
